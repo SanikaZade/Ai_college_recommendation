@@ -1,4 +1,3 @@
-
 # College Recommendation and Counseling Report Generator
 
 A production-ready Flask web application that recommends engineering colleges from student profile data, previous cutoff records, preferences, fees, placement metrics, and hostel or scholarship needs.
